@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Creator Studio: Teleprompter</title>
+  <style>
+    :root {
+      --bg: #0b0d14;
+      --surface: #141824;
+      --border: #282e42;
+      --primary: #5b4fe9;
+      --teal: #00bfa6;
+      --text: #f5f7ff;
+      --muted: #a0a7c0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px 64px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 28px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(0, 191, 166, 0.14);
+      color: var(--teal);
+      border: 1px solid rgba(0, 191, 166, 0.4);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 28px; }
+    h2 {
+      color: #ffffff;
+      font-size: 18px;
+      margin-top: 28px;
+      margin-bottom: 10px;
+      border-left: 3px solid var(--primary);
+      padding-left: 10px;
+    }
+    p, li { color: #d6dcf5; font-size: 15px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    code {
+      background: #1e2334;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 13px;
+      color: var(--teal);
+    }
+    a { color: var(--teal); }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">100% Offline-First App</span>
+    <h1>Privacy Policy — Creator Studio: Teleprompter</h1>
+    <p class="meta">
+      Package ID: <code>com.aianthro.creatorstudio</code> &bull; Effective Date: November 28, 2026
+    </p>
+
+    <p>
+      <strong>Creator Studio: Teleprompter</strong> is designed as an offline-first creator toolkit for
+      teleprompter reading, video recording, script writing, content planning, and production utilities.
+      We respect your privacy and do not operate custom cloud servers or collect your personal content.
+    </p>
+
+    <h2>1. Information Stored Locally on Your Device</h2>
+    <p>All content you create inside Creator Studio remains strictly on your device:</p>
+    <ul>
+      <li>Scripts, folders, templates, content ideas, planner schedules, checklists, saved captions, and app preferences are stored locally in on-device storage (SQLite &amp; SharedPreferences).</li>
+      <li>Recorded videos and thumbnails are saved directly to local device storage and, only when you choose <strong>Save to Gallery</strong>, exported to your device media gallery.</li>
+      <li>Local JSON backups are created on your device only when you explicitly request an export or share action.</li>
+      <li>No account login or registration is required, and no user scripts or videos are uploaded to developer servers.</li>
+    </ul>
+
+    <h2>2. App Permissions &amp; Why We Request Them</h2>
+    <p>Permissions are requested only when needed for the specific feature you choose to use:</p>
+    <ul>
+      <li><strong>Camera (<code>CAMERA</code>)</strong>: Used only in Recording Studio to preview camera feeds and record video files locally.</li>
+      <li><strong>Microphone (<code>RECORD_AUDIO</code>)</strong>: Used only to record audio alongside video in Recording Studio and to power the Voice-Follow Teleprompter.</li>
+      <li><strong>Speech Recognition</strong>: Voice-Follow uses your device's built-in speech recognition service (<code>android.speech.RecognitionService</code>) to follow your spoken pace.</li>
+      <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>, <code>VIBRATE</code>)</strong>: Used only to deliver local shoot and publishing reminders scheduled by you in Content Planner.</li>
+      <li><strong>Media / Storage Access (<code>READ_MEDIA_VIDEO</code>, legacy <code>READ_EXTERNAL_STORAGE</code> / <code>WRITE_EXTERNAL_STORAGE</code>)</strong>: Used only to save recordings to your gallery or import/export user-selected files.</li>
+      <li><strong>Wake Lock (<code>WAKE_LOCK</code>)</strong>: Keeps your screen awake during active Teleprompter and Recording Studio sessions.</li>
+      <li><strong>Internet (<code>INTERNET</code>)</strong>: Used solely for Google Play Store in-app purchases and subscription restoration. Core creator tools function offline without an internet connection.</li>
+    </ul>
+
+    <h2>3. In-App Purchases &amp; Third-Party Services</h2>
+    <ul>
+      <li><strong>Google Play Billing</strong>: Optional Creator Pro subscriptions and lifetime upgrades are processed securely by Google Play. We do not receive or store your credit card or payment details.</li>
+      <li><strong>No Advertising Trackers</strong>: Creator Studio does not currently display third-party ads or sell user data.</li>
+    </ul>
+
+    <h2>4. Data Retention &amp; Deletion</h2>
+    <p>
+      Because your data stays on your device, you have complete control at all times. You can delete all scripts,
+      ideas, plans, checklists, and local metadata inside the app via <strong>Settings &rarr; Delete All Local Data</strong>,
+      or remove everything by uninstalling the app from your device.
+    </p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>
+      Creator Studio does not knowingly collect personal information from children under 13 (or the applicable age in your jurisdiction).
+    </p>
+
+    <h2>6. Changes to This Policy</h2>
+    <p>
+      If we update this Privacy Policy in a future release (for example, when adding new optional services), the updated version will be published on this page with a revised effective date.
+    </p>
+
+    <h2>7. Contact Us</h2>
+    <p>
+      If you have any questions about this Privacy Policy or your privacy inside Creator Studio, please contact us at:<br />
+      Email: <a href="mailto:vickyprajapati789@gmail.com">vickyprajapati789@gmail.com</a>
+    </p>
+  </main>
+</body>
+</html>
