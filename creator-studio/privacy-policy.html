@@ -97,7 +97,7 @@
       <li><strong>Microphone (<code>RECORD_AUDIO</code>)</strong>: Used only to record audio alongside video in Recording Studio and to power the Voice-Follow Teleprompter.</li>
       <li><strong>Speech Recognition</strong>: Voice-Follow uses your device's built-in speech recognition service (<code>android.speech.RecognitionService</code>) to follow your spoken pace.</li>
       <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>, <code>VIBRATE</code>)</strong>: Used only to deliver local shoot and publishing reminders scheduled by you in Content Planner.</li>
-      <li><strong>Media / Storage Access (<code>READ_MEDIA_VIDEO</code>, legacy <code>READ_EXTERNAL_STORAGE</code> / <code>WRITE_EXTERNAL_STORAGE</code>)</strong>: Used only to save recordings to your gallery or import/export user-selected files.</li>
+      <li><strong>Gallery Export &amp; File Picker (legacy <code>WRITE_EXTERNAL_STORAGE</code> up to Android 9)</strong>: Used only to save your recorded MP4 clips to your device gallery or open user-selected files through the system document picker. No broad media gallery reading permission is requested.</li>
       <li><strong>Wake Lock (<code>WAKE_LOCK</code>)</strong>: Keeps your screen awake during active Teleprompter and Recording Studio sessions.</li>
       <li><strong>Internet (<code>INTERNET</code>)</strong>: Used solely for Google Play Store in-app purchases and subscription restoration. Core creator tools function offline without an internet connection.</li>
     </ul>
