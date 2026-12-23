@@ -1,11 +1,16 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.gitasaar.bhagavadgita",
       "sha256_cert_fingerprints": [
-        "CF:09:70:2E:00:ED:63:0D:13:A6:C6:50:55:3D:FE:1A:AC:CE:41:69:26:C2:35:C2:AD:D0:B1:75:67:82:58:78"
+        "CF:09:70:2E:00:ED:63:0D:13:A6:C6:50:55:3D:FE:1A:AC:CE:41:69:26:C2:35:C2:AD:D0:B1:75:67:82:58:78",
+        "9C:8B:CD:1F:A8:F0:E1:25:2F:86:0E:66:D7:8C:60:A9:15:E3:52:CD:CE:A0:2B:AF:1C:9B:F4:3A:9D:E2:F7:2D",
+        "84:E2:85:2D:99:40:C2:12:BB:1D:08:EC:B2:25:1D:DC:54:6F:68:94:A6:C4:E6:BA:30:60:73:4E:94:94:4D:FB"
       ]
     }
   }
